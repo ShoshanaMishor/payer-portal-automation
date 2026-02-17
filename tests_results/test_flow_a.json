@@ -1,0 +1,9 @@
+{
+  "payerId": "PAYER_001",
+  "taxId": "12-3456789",
+  "dateFrom": "2025-11-01",
+  "dateTo": "2026-01-31",
+  "download": true,
+  "forceRedownload": false,
+  "headless": false
+}

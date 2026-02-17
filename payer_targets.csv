@@ -1,0 +1,5 @@
+payerId,taxId,portalUrl,username,password,defaultMinDelayMs,defaultMaxConcurrency,layout
+PAYER_001,12-3456789,http://localhost:8080,provider_a,pass_a,800,1,A
+PAYER_001,98-7654321,http://localhost:8080,provider_b,pass_b,800,1,B
+PAYER_002,12-3456789,http://localhost:8080,provider_a_p2,pass_a_p2,1200,1,A
+PAYER_003,55-5555555,http://localhost:8080,provider_c,pass_c,1500,1,B
